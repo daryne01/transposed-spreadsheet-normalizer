@@ -1,0 +1,319 @@
+# raw label -> canonical metric name
+# labels get lowercased/trimmed before matching, section context (e1/e2) added by the loader
+
+aliases:
+  # generation, e1/e2
+  kwh_reading_chp:
+    - "kwh reading (chp)"
+  kwh_generated:
+    - "kwh generated"
+  engine_hrs:
+    - "engine hrs"
+  hrs_run_day:
+    - "hrs run/day"
+    - "hrs run /day"
+  kwh_per_chp_hrs:
+    - "kwh generated/ chp hrs run"
+    - "kwh generated/chp hrs run"
+  pct_engine_output:
+    - "% engine output"
+  cumulative_engine_output:
+    - "cumilative engine output (month)"
+    - "cumulative engine output (month)"
+  missed_generation:
+    - "missed generation"
+  secondary_downtime:
+    - "secondary downtime"
+  acs_downtime:
+    - "acs downtime"
+    - "alt downtime"
+  reasons_missed_gen:
+    - "reasons for missed gen"
+
+  # combined / OEE
+  mtd_average_oee:
+    - "mtd average oee"
+  combined_oee_daily:
+    - "combined oee (daily)"
+    - "combined oee"
+  combined_kwh_daily:
+    - "combined kwh (daily)"
+    - "combined kwh"
+  combined_losses_daily:
+    - "combined losses (daily)"
+    - "combined losses"
+
+  # feed
+  additive:
+    - "additive:"
+    - "additive"
+  feed_change:
+    - "feed change?"
+    - "feed change"
+  dig_1_feed:
+    - "dig 1 feed"
+  dig_2_feed:
+    - "dig 2 feed"
+  dig_3_feed:
+    - "dig 3 feed"
+  total_feed_m3:
+    - "total feed (m3)"
+    - "total feed"
+
+  # gas / OLR
+  gas_generation_ratio:
+    - "gas / generation ratio"
+    - "gas/ generation ratio"
+    - "gas/generation ratio"
+  gas_produced:
+    - "gas produced"
+  gas_feed_ratio:
+    - "gas/feed ratio"
+    - "gas / feed ratio"
+  flare_mins_run:
+    - "flare mins run"
+  flare_flow:
+    - "flare flow"
+  dm_pct_sample_trioliet:
+    - "dm % sample trioliet"
+    - "dm% sample trioliet"
+  dm:
+    - "dm"
+  dm_pct_menu:
+    - "dm % menu"
+    - "dm% menu"
+  cod_buffer_tank:
+    - "cod buffer tank"
+  dm_pct_buffer_tank:
+    - "dm % buffer tank"
+    - "dm% buffer tank"
+  vs:
+    - "vs"
+  d1_olr:
+    - "d1 olr"
+  d2_olr:
+    - "d2 olr"
+  d3_olr:
+    - "d3 olr"
+  total_olr:
+    - "total olr"
+  kw_per_t_fed:
+    - "kw/t fed"
+  retention_days:
+    - "retention in days"
+    - "retention days"
+
+  # biology
+  dig_1_ph:
+    - "dig 1 ph"
+  dig_2_ph:
+    - "dig 2 ph"
+  dig_3_ph:
+    - "dig 3 ph"
+  dig_1_fos:
+    - "dig 1 fos"
+    - "d1 fos"
+  dig_2_fos:
+    - "dig 2 fos"
+    - "d2 fos"
+  dig_3_fos:
+    - "dig 3 fos"
+    - "d3 fos"
+  dig_1_fostac:
+    - "dig 1 fostac"
+    - "d1 fostac"
+  dig_2_fostac:
+    - "dig 2 fostac"
+    - "d2 fostac"
+  dig_3_fostac:
+    - "dig 3 fostac"
+    - "d3 fostac"
+  fos_average:
+    - "fos average"
+  methane:
+    - "methane"
+  oxygen:
+    - "oxygen"
+  h2s:
+    - "h2s"
+  co2:
+    - "co2"
+
+  # consumables
+  borehole_water:
+    - "borehole water"
+  borehole_water_garage:
+    - "borehole water to garage"
+  drinking_water:
+    - "drinking water"
+  lime:
+    - "lime"
+  ferric_chloride:
+    - "ferric chloride"
+  iron_hydroxide_dosed:
+    - "iron hydroxide dosed"
+  iron_hydroxide_stock:
+    - "iron hydroxide stock"
+  boc_and_elements:
+    - "boc and elements"
+  diesel_delivered:
+    - "diesel delivered"
+  oils_grease:
+    - "oils / grease"
+    - "oils/grease"
+  lab_chemicals:
+    - "lab chemicals"
+
+  # meter readings
+  e1_generation_meter:
+    - "e1 generation meter"
+  e1_parasitic_meter:
+    - "e1 parasitic meter"
+  e1_import_meter:
+    - "e1 import meter"
+  e1_export_meter:
+    - "e1 export meter"
+  e2_generation_meter:
+    - "e2 generation meter"
+  e2_parasitic_meter:
+    - "e2 parasitic meter"
+  e2_import_meter:
+    - "e2 import meter"
+  e2_export_meter:
+    - "e2 export meter"
+  acs_1_meter_bread_shed:
+    - "acs 1 meter - bread shed"
+    - "acs 1 meter"
+  acs_2_meter_ad_plant:
+    - "acs 2 meter - ad plant"
+    - "acs 2 meter"
+
+  # meter calcs, only shows up some months
+  e1_generation_meter_calcs:
+    - "e1 generation meter calcs"
+  e2_generation_meter_calcs:
+    - "e2 generation meter calcs"
+
+  # levels & process
+  digestate_recirculated:
+    - "digestate recirculated"
+  pasteuriser_flow_meter:
+    - "pasteruiser flow meter"
+    - "pasteuriser flow meter"
+  volume_pasteurised:
+    - "volume pasteurised"
+  day_tank_level:
+    - "day tank level"
+  buffer_tank_level:
+    - "buffer tank level"
+  digester_1_level:
+    - "digester 1 level:"
+    - "digester 1 level"
+  digester_2_level:
+    - "digester 2 level:"
+    - "digester 2 level"
+  digester_3_level:
+    - "digester 3 level:"
+    - "digester 3 level"
+  digester_4_level:
+    - "digester 4 level:"
+    - "digester 4 level"
+  digester_1_temperature:
+    - "digester 1 temperature:"
+    - "digester 1 temperature"
+  digester_2_temperature:
+    - "digester 2 temperature:"
+    - "digester 2 temperature"
+  digester_3_temperature:
+    - "digester 3 temperature:"
+    - "digester 3 temperature"
+  digester_4_temperature:
+    - "digester 4 temperature:"
+    - "digester 4 temperature"
+  pasteuriser_used:
+    - "pasteuriser used: p1/p2:"
+    - "pasteuriser used"
+  digestate_spread:
+    - "digestate spread"
+  storage_site_f:
+    - "storage site f:"
+    - "storage site f"
+  storage_site_g:
+    - "storage site g:"
+    - "storage site g"
+  storage_site_h:
+    - "storage site h"
+  storage_site_i:
+    - "storage site i"
+  storage_site_a:
+    - "storage_site_a:"
+    - "storage_site_a"
+  storage_site_b:
+    - "storage site b:"
+    - "storage site b"
+  storage_site_c:
+    - "storage_site_c:"
+    - "storage_site_c"
+  storage_site_d:
+    - "storage site d:"
+    - "storage site d"
+  storage_site_e:
+    - "storage site e:"
+    - "storage site e"
+  digestate_to_store:
+    - "digestate to store"
+
+  # digestate store totals — one shared block after all the individual store levels
+  digestate_store_total:
+    - "total"
+  digestate_store_capacity:
+    - "capacity"
+  digestate_store_space:
+    - "space"
+  digestate_store_estimated_full_date:
+    - "estimated full date"
+  digestate_store_pct_full:
+    - "% full:"
+    - "% full"
+
+# section headers, just used for tagging, not real metrics
+section_headers:
+  - "generation:"
+  - "feed"
+  - "gas produced / olr:"
+  - "biology:"
+  - "consumables:"
+  - "meter readings:"
+  - "levels & process:"
+  - "digestate store levels:"
+
+# free-text rows, skip these, don't log as unmapped
+excluded_labels:
+  - "comments"
+
+# engine sub-headers
+engine_headers:
+  - "e1"
+  - "e2"
+
+# months to process — add earlier ones here when needed, no code changes required
+month_sheets:
+  - "Jan 25"
+  - "Feb 25"
+  - "Mar 25"
+  - "Apr 25"
+  - "May 25"
+  - "June 25"
+  - "July 25"
+  - "Aug 25"
+  - "Sept 25"
+  - "Oct 25"
+  - "Nov 25"
+  - "Dec 25"
+  - "Jan 26"
+  - "Feb 26"
+  - "March 26"
+  - "April 26"
+  - "May 26"
+  - "June 26"
+  - "July 26"
